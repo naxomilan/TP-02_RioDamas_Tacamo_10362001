@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp*
+.Ruserdata
+.Renviron
+.env
+*.pem
+*.key
+Thumbs.db
+.DS_Store
+~$*
+*.7z
