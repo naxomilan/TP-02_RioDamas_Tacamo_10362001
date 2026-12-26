@@ -1,6 +1,11 @@
 # Ejecutar desde la raiz del TP02. Por ahora se prueba solo la configuracion.
 # Incorporar los modulos revisados en orden de dependencia. Consultar 04_scripts/README.md.
-scripts_tp02 <- c("00_setup.R")
+scripts_tp02 <- c(
+  "00_setup.R",
+  # Precipitacion (Fernanda, F-01 y F-02)
+  "02_precipitacion.R",
+  "04_maximos_p.R"
+)
 rutas_tp02 <- file.path("04_scripts", scripts_tp02)
 faltantes_tp02 <- rutas_tp02[!file.exists(rutas_tp02)]
 if (length(faltantes_tp02) > 0) {
