@@ -2,7 +2,7 @@
 
 Líder del equipo — Javier Ignacio Millán Arce (@naxomilan).
 
-El líder organiza el trabajo, coordina acuerdos, revisa los pull requests y verifica la versión entregada. El [registro de liderazgo](03_metadatos/LIDERAZGO.md) vincula estas acciones a sus evidencias.
+El líder organiza el trabajo, coordina acuerdos, revisa los pull requests y verifica la versión entregada. Las actividades de coordinación, liderazgo y desarrollo técnico se registran en la sección de aportes realizados, junto con sus respectivas evidencias.
 
 ## Responsabilidades previstas
 
@@ -19,6 +19,9 @@ Agregar una fila al completar cada aporte. Usar enlaces a la incidencia, commit,
 
 | Fecha | Integrante | Tarea | Acción y resultado comprobado | Evidencia |
 |---|---|---|---|---|
+| 26/12/2026 | Ignacio Millán | I-01 | Creación y estructuración del repositorio, configuración inicial, envío de invitaciones y comprobación de run_all.R. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/ec63c1586aa05640ad8ecec4526a7749daf6328a) |
+| 26/12/2026 | Ignacio Millán | I-01 | Coordinación de la selección del evento de crecida de mayo de 2026 y documentación de los criterios técnicos de selección. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/de13e908fcd1c03ff362d42ba4f674c39c40ffb5) |
+| 26/12/2026 | Ignacio Millán | Apoyo A-01 | Búsqueda, descarga y revisión preliminar de caudales instantáneos de la DGA para el evento seleccionado. Incorporación de los datos originales y sus metadatos. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/855e565186d5253b1f65b05a81208905977c6fad) |
 
 ## Anexo del dossier
 

@@ -5,8 +5,7 @@ Estación DGA y código CAMELS-CL 10362001 · Región de Los Lagos, Chile
 
 Líder del Equipo 02 — Javier Ignacio Millán Arce ([@naxomilan](https://github.com/naxomilan)). Coordina las tareas y decisiones técnicas, revisa e integra los cambios, configura HEC-HMS y reúne los productos de entrega.
 
-[Trabajo anterior · TP01](https://github.com/naxomilan/TP-01_RioDamas_Tacamo_10362001) · [Integrantes y contribuciones](CONTRIBUTORS.md) · [Tareas y plazos](TAREAS.md) · [Acuerdos técnicos](03_metadatos/ACUERDOS.md) · [Registro de liderazgo](03_metadatos/LIDERAZGO.md)
-
+[Trabajo anterior · TP01](https://github.com/naxomilan/TP-01_RioDamas_Tacamo_10362001) · [Integrantes y contribuciones](CONTRIBUTORS.md) · [Tareas y plazos](TAREAS.md) · [Acuerdos técnicos](03_metadatos/ACUERDOS.md) 
 ## Objetivo y estado
 
 Estudiar los máximos anuales de precipitación y caudal, cuantificar la incertidumbre de los valores de diseño y evaluar un evento de crecida mediante SCS-CN y el hidrograma unitario sintético del SCS en HEC-HMS.
