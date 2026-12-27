@@ -14,7 +14,7 @@
 #
 # Salidas:
 #   02_datos_procesados/p_diaria.csv     fecha, P_mm
-#   02_datos_procesados/p_sub.csv        fecha_hora_agromet, P de cada estacion (mm/h), P_media_mm, n_estaciones
+#   02_datos_procesados/p_sub.csv        fecha_hora_inicio, fecha_hora_fin, P de cada estacion (mm/h), P_media_mm, n_estaciones
 #   07_tablas/control_p_sub.csv          control de calidad de cada estacion horaria
 #
 # Nota:
@@ -126,14 +126,16 @@ cols <- setdiff(names(p_sub), "t")
 p_sub$P_media_mm <- round(rowMeans(p_sub[, cols, drop = FALSE], na.rm = TRUE), 2)
 p_sub$P_media_mm[is.nan(p_sub$P_media_mm)] <- NA
 p_sub$n_estaciones <- rowSums(!is.na(p_sub[, cols, drop = FALSE]))
-p_sub$fecha_hora_agromet <- format(p_sub$t, "%Y-%m-%d %H:%M")
-p_sub <- p_sub[, c("fecha_hora_agromet", cols, "P_media_mm", "n_estaciones")]
+# Hora local de Chile y Agromet marca el INICIO
+p_sub$fecha_hora_inicio <- format(p_sub$t, "%Y-%m-%d %H:%M")
+p_sub$fecha_hora_fin    <- format(p_sub$t + 3600, "%Y-%m-%d %H:%M")
+p_sub <- p_sub[, c("fecha_hora_inicio", "fecha_hora_fin", cols, "P_media_mm", "n_estaciones")]
 
 write.csv(p_sub, file.path(dir_proc, "p_sub.csv"), row.names = FALSE)
 control <- do.call(rbind, control)
 write.csv(control, file.path(dir_tabla, "control_p_sub.csv"), row.names = FALSE)
 
-cat("p_sub.csv:", nrow(p_sub), "horas,", p_sub$fecha_hora_agromet[1], "a",
-    p_sub$fecha_hora_agromet[nrow(p_sub)], "| estaciones:", paste(cols, collapse = ", "), "\n")
+cat("p_sub.csv:", nrow(p_sub), "horas,", p_sub$fecha_hora_inicio[1], "a",
+    p_sub$fecha_hora_inicio[nrow(p_sub)], "| estaciones:", paste(cols, collapse = ", "), "\n")
 print(control[, c("estacion", "horas", "horas_sin_dato", "sin_medir_T0_HR0",
                   "P_total_mm", "P_max_horaria_mm")], row.names = FALSE)
