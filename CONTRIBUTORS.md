@@ -22,6 +22,10 @@ Agregar una fila al completar cada aporte. Usar enlaces a la incidencia, commit,
 | 26/12/2026 | Ignacio Millán | I-01 | Creación y estructuración del repositorio, configuración inicial, envío de invitaciones y comprobación de run_all.R. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/ec63c1586aa05640ad8ecec4526a7749daf6328a) |
 | 26/12/2026 | Ignacio Millán | I-01 | Coordinación de la selección del evento de crecida de mayo de 2026 y documentación de los criterios técnicos de selección. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/de13e908fcd1c03ff362d42ba4f674c39c40ffb5) |
 | 26/12/2026 | Ignacio Millán | Apoyo A-01 | Búsqueda, descarga y revisión preliminar de caudales instantáneos de la DGA para el evento seleccionado. Incorporación de los datos originales y sus metadatos. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/855e565186d5253b1f65b05a81208905977c6fad) |
+| 29/12/2026 | Alexis Llanquinao | A-01 | Incorporación de los caudales diarios originales de la DGA, revisión de la serie 1986-2026 y obtención de los máximos anuales (32 años válidos de 40). Máximos de 1995, 2006 y 2023 comparados con el archivo de la DGA. | [Datos](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/da490473a86306bc743b71e4fda80be8d5578e91), [03](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/98d00218487e1eafd78ee4aae14e11506ffbe318), [05](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/01fcee4bef16de019a90c9b14dfdb833957f8ac0) |
+| 29/12/2026 | Alexis Llanquinao | A-02 | Estadísticos descriptivos de P y Q, ciclo mensual y curva de duración de caudales. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/1c0f1d1968ea7948bc11536a5809badc8dffcbb3) |
+| 29/12/2026 | Alexis Llanquinao | A-03 | Ajuste de Gumbel y GEV por máxima verosimilitud a los máximos anuales de Q, con pruebas de bondad de ajuste. | [Commit](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/bfe982aee9847d139fe3814f1524aae58b542237) |
+| 29/12/2026 | Alexis Llanquinao | A-04 | Sensibilidad de los ajustes con 100, 67 y 50 % del registro y cuantiles de P y Q para T de 2 a 100 años, con IC del 95 %. | [10](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/856a68603cca3175ce334acd763c8d2ee6e71c89), [11](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/commit/6ae751b342758dad0ddc504e86381d093c3fa679) |
 
 ## Anexo del dossier
 
@@ -33,3 +37,4 @@ Completar al cierre con los aportes efectivos y una descripción por persona. Ca
 | Fernanda | — | — | — | — | — |
 | Alexis | — | — | — | — | — |
 | Vicente | — | — | — | — | — |
+
