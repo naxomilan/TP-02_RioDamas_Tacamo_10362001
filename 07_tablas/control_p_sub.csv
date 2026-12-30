@@ -1,0 +1,4 @@
+"estacion","archivos","inicio","fin","horas","horas_sin_dato","filas_ausentes","duplicadas","sin_medir_T0_HR0","negativas","horas_sobre_30mm","P_total_mm","P_max_horaria_mm"
+"AG137_Osorno","Agromet_137_Osorno_2026-05-01_2026-05-15.csv; Agromet_137_Osorno_2026-06-01_2026-06-15.csv","2026-05-01 00:00","2026-06-15 23:00",1104,399,384,0,15,0,0,169.4,10.8
+"AG271_DesagueRupanco","Agromet_271_DesagueRupanco_2026-05-01_2026-05-15.csv; Agromet_271_DesagueRupanco_2026-06-01_2026-08-15.csv","2026-05-01 00:00","2026-08-15 23:00",2568,384,384,0,0,0,0,723.9,10.7
+"AG376_Rucatayo","Agromet_376_Rucatayo_2026-05-01_2026-05-15.csv; Agromet_376_Rucatayo_2026-06-01_2026-08-15.csv","2026-05-01 00:00","2026-08-15 23:00",2568,385,384,0,0,0,0,698.7,8.1
