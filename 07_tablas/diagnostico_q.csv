@@ -1,0 +1,3 @@
+"modelo","variable","n","loc_m3s","scale_m3s","shape","ee_loc","ee_scale","ee_shape","limite_m3s","convergencia","KS","AD","AIC","BIC","p_KS","p_AD"
+"Gumbel","Max. anual de Q medio diario",32,71.172,28.413,0,5.308,3.967,NA,Inf,0,0.169,0.623,318.517,321.449,0.005,0.087
+"GEV","Max. anual de Q medio diario",32,74.045,30.48,-0.182,6.452,4.911,0.191,241.816,0,0.132,0.528,319.768,324.165,0.081,0.083
