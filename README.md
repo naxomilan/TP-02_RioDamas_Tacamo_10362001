@@ -5,23 +5,28 @@ Estación DGA y código CAMELS-CL 10362001 · Región de Los Lagos, Chile
 
 Líder del Equipo 02 — Javier Ignacio Millán Arce ([@naxomilan](https://github.com/naxomilan)). Coordina las tareas y decisiones técnicas, revisa e integra los cambios, configura HEC-HMS y reúne los productos de entrega.
 
-[Trabajo anterior · TP01](https://github.com/naxomilan/TP-01_RioDamas_Tacamo_10362001) · [Integrantes y contribuciones](CONTRIBUTORS.md) · [Tareas y plazos](TAREAS.md) · [Acuerdos técnicos](03_metadatos/ACUERDOS.md) 
+[Trabajo anterior · TP01](https://github.com/naxomilan/TP-01_RioDamas_Tacamo_10362001) · [Integrantes y contribuciones](CONTRIBUTORS.md) · [Tareas y plazos](TAREAS.md) · [Acuerdos técnicos](03_metadatos/ACUERDOS.md)
 ## Objetivo y estado
 
 Estudiar los máximos anuales de precipitación y caudal, cuantificar la incertidumbre de los valores de diseño y evaluar un evento de crecida mediante SCS-CN y el hidrograma unitario sintético del SCS en HEC-HMS.
 
-Este repositorio comienza con la estructura del proyecto y una prueba de configuración en R. Las series, los análisis y las simulaciones se incorporarán después de su revisión. La entrega está prevista para el 5 de enero de 2027 a las 20:00 h por Campus Virtual, sujeta al cierre de la plataforma.
+La integración local de V-01 a V-03 usa la media aritmética horaria de Fernanda y los caudales preparados por Alexis. Para la crecida se conserva la hora local de ambas series (UTC−4 en mayo). Falta revisar la sección de salida y contrastar el volumen directo antes de calibrar. La entrega está prevista para el 5 de enero de 2027 a las 20:00 h por Campus Virtual, sujeta al cierre de la plataforma.
 
 ## Cómo partir
 
 1. Consultar [TAREAS.md](TAREAS.md) y revisar las [incidencias abiertas](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/issues) para evitar duplicados.
-2. Clonar el repositorio. Abrir el proyecto de RStudio de la raíz y ejecutar en la consola de R la línea siguiente.
+2. Clonar el repositorio y [preparar los 12 originales de uso local](01_datos_originales/README.md).
+3. Abrir el proyecto de RStudio de la raíz y ejecutar en la consola de R la línea siguiente.
 
 ~~~r
 source("run_all.R", encoding = "UTF-8")
 ~~~
 
-La prueba inicial usa solo R base. Comprueba las carpetas, la estación y la configuración. Genera 03_metadatos/R_sessionInfo.txt. Todavía no ejecuta los análisis 01-17 ni corre HEC-HMS. El líder integrará los módulos revisados en el orden explícito de run_all.R. Las instrucciones de simulación se incorporarán con la primera corrida reproducible.
+El flujo usa R y `terra`. Los módulos 00 a 06 preparan los insumos y las estadísticas descriptivas. Los módulos 12 y 13 calculan el evento de mayo y los parámetros de HEC-HMS. Los datos se leen del disco. Los cálculos de frecuencia de los módulos 09 a 11 se ejecutan si están instalados `fitdistrplus` y `extRemes`. Si faltan, R muestra un aviso y conserva cualquier resultado previo de esos tres módulos. Los módulos 07 y 08 aún están pendientes de integración.
+
+La lluvia incremental de 1 h queda en `05_hec_hms/entradas/v02/lluvia_media_aritmetica_1h.csv`. El caudal observado de 30 min se consulta en `02_datos_procesados/q_sub.csv`. Los cinco días previos suman 31,22 mm. Para el evento se adopta **CN I = 63,82**. La fila `base` y las cinco variaciones de `05_hec_hms/entradas/v03/escenarios.csv` parten de este valor. En `07_tablas/parametros_hms.csv`, el campo `CN_II_referencia` conserva el CN II ponderado (80,77). El modelo de HEC-HMS se ejecuta por separado. La sesión de R se registra en `03_metadatos/R_sessionInfo.txt`.
+
+[Fuentes, supuestos y controles de V-01 a V-03](03_metadatos/V01_V02_V03.md)
 
 ## Organización
 
