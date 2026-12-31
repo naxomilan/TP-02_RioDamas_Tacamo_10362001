@@ -15,7 +15,7 @@ La integración local de V-01 a V-03 usa la media aritmética horaria de Fernand
 ## Cómo partir
 
 1. Consultar [TAREAS.md](TAREAS.md) y revisar las [incidencias abiertas](https://github.com/naxomilan/TP-02_RioDamas_Tacamo_10362001/issues) para evitar duplicados.
-2. Clonar el repositorio y [preparar los 12 originales de uso local](01_datos_originales/README.md).
+2. Clonar el repositorio o descargar y descomprimir el ZIP. Para V-01 a V-03 se incluyen los [22 archivos originales](01_datos_originales/README.md). Conservar las subcarpetas y los nombres de archivo.
 3. Abrir el proyecto de RStudio de la raíz y ejecutar en la consola de R la línea siguiente.
 
 ~~~r

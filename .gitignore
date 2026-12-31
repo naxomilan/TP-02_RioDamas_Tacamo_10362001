@@ -14,17 +14,3 @@ Thumbs.db
 
 # Mantener el mapa mundial de suelos en el equipo local.
 /01_datos_originales/suelos/HYSOGs250m_Soil_Groups_reclassified.tif
-
-# Insumos de uso local documentados en 01_datos_originales/README.md
-/01_datos_originales/camels/camels_cl_10362001.zip
-/01_datos_originales/precipitacion/agromet/Agromet_137_Osorno_2026-04-27_2026-04-30.csv
-/01_datos_originales/precipitacion/agromet/Agromet_271_DesagueRupanco_2026-04-27_2026-04-30.csv
-/01_datos_originales/precipitacion/agromet/Agromet_376_Rucatayo_2026-04-27_2026-04-30.csv
-/01_datos_originales/tp01/cauce_principal.gpkg
-/01_datos_originales/tp01/caudal_diario_dga_10362001.csv
-/01_datos_originales/tp01/cobertura_conaf_2018.gpkg
-/01_datos_originales/tp01/cuenca_rio_damas.gpkg
-/01_datos_originales/tp01/dem_acondicionado.tif
-/01_datos_originales/tp01/dem_utm18s_30m.tif
-/01_datos_originales/tp01/flow_accumulation.tif
-/01_datos_originales/tp01/red_drenaje_rio_damas.gpkg
