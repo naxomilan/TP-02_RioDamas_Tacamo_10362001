@@ -4,7 +4,10 @@ scripts_tp02 <- c(
   "00_setup.R",
   # Precipitacion (Fernanda, F-01 y F-02)
   "02_precipitacion.R",
-  "04_maximos_p.R"
+  "04_maximos_p.R",
+  # Ajustes Gumbel y GEV por MLE (Fernanda, F-03 y F-04)
+  "07_ajustes_mle.R",
+  "08_ajuste_p.R"
 )
 rutas_tp02 <- file.path("04_scripts", scripts_tp02)
 faltantes_tp02 <- rutas_tp02[!file.exists(rutas_tp02)]

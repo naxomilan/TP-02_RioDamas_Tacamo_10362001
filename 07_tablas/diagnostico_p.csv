@@ -1,0 +1,3 @@
+"variable","unidad","modelo","n","loc","scale","shape","ee_loc","ee_scale","ee_shape","limite_inferior","limite_superior","en_soporte","converge","logL","AIC","BIC","KS","AD","p_KS","p_AD","simulaciones","simulaciones_fallidas","shape_inf","shape_sup","elegido"
+"P1d,max areal","mm","Gumbel",62,46.9474,9.8334,0,1.3102,1.0044,NA,NA,NA,TRUE,TRUE,-241.2608,486.5217,490.7759,0.0589,0.2357,0.86,0.789,1000,0,NA,NA,TRUE
+"P1d,max areal","mm","GEV",62,46.4104,9.4266,0.1029,1.361,1.0322,0.1028,-45.2075,NA,TRUE,TRUE,-240.6831,487.3661,493.7475,0.057,0.1168,0.828,0.989,1000,0,-0.0985,0.3043,FALSE
