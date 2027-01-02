@@ -11,3 +11,6 @@ Thumbs.db
 .DS_Store
 ~$*
 *.7z
+
+# Mantener el mapa mundial de suelos en el equipo local.
+/01_datos_originales/suelos/HYSOGs250m_Soil_Groups_reclassified.tif
